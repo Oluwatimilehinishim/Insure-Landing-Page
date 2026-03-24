@@ -1,0 +1,542 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Karla:wght@400;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+}
+
+img{
+    display: block;
+    max-width: 100%;
+}
+
+button{
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem 5rem;
+    font-family: 'Karla', sans-serif;
+    position: relative;
+    z-index: 2;
+    background: white;
+}
+
+.nav-left img{
+    width: 112px;
+}
+
+.nav-toggle{
+    display: none;
+    background: none;
+    border: 1px solid hsl(256, 26%, 20%);
+    padding: 0.45rem;
+}
+
+.nav-toggle img{
+    width: 16px;
+}
+
+.nav-right{
+    display: flex;
+    align-items: center;
+    gap: 1.8rem;
+}
+
+.nav-right a{
+    font-family: 'Karla', sans-serif;
+    text-decoration: none;
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    color: hsl(216, 30%, 68%);
+    transition: color 0.3s ease-out;
+}
+
+.nav-right a:hover{
+    color: hsl(270, 9%, 17%);
+}
+
+.nav-right button,
+section .section-texts button,
+article .box button{
+    padding: 0.8rem 1.8rem;
+    background: none;
+    font-family: 'Karla', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border: 1px solid currentColor;
+    transition: 0.3s ease-out;
+}
+
+.nav-right button{
+    color: hsl(256, 26%, 20%);
+}
+
+.nav-right button:hover{
+    background: hsl(270, 9%, 17%);
+    color: white;
+}
+
+hr{
+    width: 150px;
+}
+
+section{
+    position: relative;
+    background: hsl(256, 26%, 20%);
+    color: white;
+    padding: 6rem 5rem 7rem;
+    overflow: hidden;
+}
+
+section .section-texts{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section .section-texts .left{
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+    width: min(100%, 540px);
+    padding-top: 3rem;
+}
+
+.header-top{
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.header-top h1,
+article .top h1,
+article .icon h1,
+article .box h1{
+    font-family: 'DM Serif Display', serif;
+}
+
+.header-top h1{
+    font-size: clamp(3rem, 4vw, 4.2rem);
+    line-height: 0.95;
+}
+
+section .section-texts p{
+    font-family: 'Karla', sans-serif;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+section .section-texts button{
+    width: fit-content;
+    color: white;
+}
+
+section .section-texts button:hover{
+    background: white;
+    color: hsl(256, 26%, 20%);
+}
+
+section .intro-right{
+    position: absolute;
+    top: 0;
+    right: 0;
+    pointer-events: none;
+}
+
+section .intro-right img{
+    width: 430px;
+}
+
+section .intro-left{
+    position: absolute;
+    left: 0;
+    bottom: -210px;
+    pointer-events: none;
+}
+
+section .intro-left img{
+    width: 180px;
+}
+
+section .right{
+    width: min(100%, 540px);
+    transform: translateY(6rem);
+}
+
+section .right img{
+    width: 100%;
+}
+
+article{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 19rem 5rem 10rem;
+}
+
+article .top{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+article .top h1{
+    color: hsl(256, 26%, 20%);
+    font-size: clamp(2.6rem, 3vw, 4rem);
+}
+
+article .icon{
+    margin-top: 5rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+article .snappy,
+article .prices,
+article .people{
+    width: 100%;
+    max-width: 350px;
+}
+
+article .icon h1{
+    color: hsl(256, 26%, 20%);
+    font-size: 1.7rem;
+    margin-bottom: 1rem;
+}
+
+article .icon p{
+    color: hsl(216, 30%, 68%);
+    font-family: 'Karla', sans-serif;
+    line-height: 1.7;
+}
+
+article .icon img{
+    width: 86px;
+    margin-bottom: 2rem;
+}
+
+article .box{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-top: 9rem;
+    padding: 4.5rem 5rem;
+    color: white;
+    background-color: hsl(256, 26%, 20%);
+    overflow: hidden;
+}
+
+article .box h1{
+    font-size: clamp(2.4rem, 3vw, 3.5rem);
+    line-height: 0.95;
+}
+
+article .box button{
+    color: white;
+    position: relative;
+    z-index: 1;
+}
+
+article .box button:hover{
+    background: white;
+    color: hsl(256, 26%, 20%);
+}
+
+article .work{
+    position: absolute;
+    right: 5rem;
+    bottom: 8.5rem;
+    width: min(420px, 32vw);
+    pointer-events: none;
+}
+
+footer{
+    padding: 4rem 5rem;
+    background-color: hsl(0, 0%, 98%);
+    background-image: url('images/bg-pattern-footer-desktop.svg');
+    background-repeat: no-repeat;
+    background-size: auto;
+    font-family: 'Karla', sans-serif;
+}
+
+footer .top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    padding-bottom: 2rem;
+}
+
+footer .top .right{
+    display: flex;
+    gap: 1rem;
+}
+
+footer .top .right img{
+    width: 24px;
+}
+
+footer hr{
+    width: 100%;
+    border: none;
+    border-top: 1px solid hsl(273, 4%, 51%, 0.25);
+}
+
+footer .last{
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+footer .last .company,
+footer .last .help,
+footer .last .contact,
+footer .last .others{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+footer .butt{
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+footer p{
+    color: hsl(273, 4%, 51%);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    font-size: 0.82rem;
+}
+
+footer a{
+    text-decoration: none;
+    color: hsl(256, 26%, 20%);
+    font-weight: 700;
+    font-size: 0.82rem;
+    letter-spacing: 0.08em;
+}
+
+@media (max-width: 768px){
+    nav{
+        padding: 1.5rem;
+    }
+
+    .nav-toggle{
+        display: block;
+    }
+
+    .nav-right{
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 1.5rem;
+        right: 1.5rem;
+        padding: 2.5rem 1.5rem;
+        background-color: hsl(270, 9%, 17%);
+        background-image: url('images/bg-pattern-mobile-nav.svg');
+        background-repeat: no-repeat;
+        background-position: bottom center;
+        background-size: 100% auto;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1.5rem;
+        text-align: center;
+        min-height: calc(100vh - 7rem);
+        z-index: 5;
+    }
+
+    .nav-right.is-open{
+        display: flex;
+    }
+
+    .nav-right a{
+        color: white;
+        font-size: 1.1rem;
+    }
+
+    .nav-right button{
+        width: 100%;
+        color: white;
+        border-color: white;
+        padding: 1rem 1.8rem;
+    }
+
+    .nav-right button:hover{
+        background: white;
+        color: hsl(270, 9%, 17%);
+    }
+
+    hr{
+        width: 100%;
+        max-width: 150px;
+    }
+
+    section{
+        padding: 0 0 8.75rem;
+    }
+
+    section .section-texts{
+        flex-direction: column-reverse;
+        gap: 0;
+    }
+
+    section .section-texts .left{
+        width: 100%;
+        padding: 6rem 1.5rem 0;
+        align-items: center;
+        text-align: center;
+    }
+
+    .header-top{
+        gap: 1rem;
+        align-items: center;
+    }
+
+    .header-top hr{
+        display: none;
+    }
+
+    .header-top h1{
+        font-size: 3rem;
+    }
+
+    section .section-texts p{
+        font-size: 1rem;
+    }
+
+    section .section-texts button{
+        width: auto;
+    }
+
+    section .right{
+        width: 100%;
+        transform: none;
+    }
+
+    section .right img{
+        width: 100%;
+    }
+
+    section .intro-right{
+        top: auto;
+        right: 0;
+        bottom: 11.5rem;
+    }
+
+    section .intro-right img{
+        content: url('images/bg-pattern-intro-right-mobile.svg');
+        width: 124px;
+    }
+
+    section .intro-left{
+        top: 28.6rem;
+        bottom: auto;
+        left: 0;
+    }
+
+    section .intro-left img{
+        content: url('images/bg-pattern-intro-left-mobile.svg');
+        width: 168px;
+    }
+
+    article{
+        padding: 9rem 1.5rem 8.75rem;
+        align-items: center;
+        text-align: center;
+    }
+
+    article .top{
+        width: 100%;
+        align-items: center;
+        gap: 2.5rem;
+    }
+
+    article .top hr{
+        max-width: 150px;
+    }
+
+    article .icon{
+        margin-top: 5rem;
+        flex-direction: column;
+        align-items: center;
+        gap: 3.5rem;
+    }
+
+    article .box{
+        margin-top: 8rem;
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        padding: 4.5rem 1.5rem;
+    }
+
+    article .box h1{
+        font-size: 2.5rem;
+    }
+
+    article .work{
+        content: url('images/bg-pattern-how-we-work-mobile.svg');
+        right: 1.5rem;
+        bottom: 12rem;
+        width: 176px;
+    }
+
+    footer{
+        padding: 5.5rem 1.5rem 4rem;
+        background-image: url('images/bg-pattern-footer-mobile.svg');
+        background-size: 100% auto;
+        text-align: center;
+    }
+
+    footer .top{
+        flex-direction: column;
+    }
+
+    footer .last{
+        flex-direction: column;
+        align-items: center;
+        gap: 3rem;
+    }
+}
+
+@media (max-width: 375px){
+    .header-top h1{
+        font-size: 2.95rem;
+    }
+
+    article .top h1{
+        font-size: 2.8rem;
+    }
+
+    article .box h1{
+        font-size: 2.45rem;
+    }
+
+    section .intro-left{
+        top: 27.9rem;
+    }
+
+    section .intro-right{
+        bottom: 12rem;
+    }
+}
